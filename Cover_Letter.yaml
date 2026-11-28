@@ -91,19 +91,19 @@ design:
   # links:
   #   underline: true
   #   show_external_link_icon: false
-  # header:
-  #   alignment: center
-  #   photo_width: 3.5cm
-  #   photo_position: left
-  #   photo_space_left: 0.4cm
-  #   photo_space_right: 0.4cm
-  #   space_below_name: 0.7cm
-  #   space_below_headline: 0.7cm
-  #   space_below_connections: 0.7cm
-  #   connections:
-  #     phone_number_format: national
-  #     hyperlink: true
-  #     show_icons: false
+  header:
+    #   alignment: center
+    #   photo_width: 3.5cm
+    #   photo_position: left
+    #   photo_space_left: 0.4cm
+    #   photo_space_right: 0.4cm
+    #   space_below_name: 0.7cm
+    #   space_below_headline: 0.7cm
+    #   space_below_connections: 0.7cm
+    connections:
+      #     phone_number_format: national
+      #     hyperlink: true
+      show_icons: true
   #     display_urls_instead_of_usernames: true
   #     separator: '|'
   #     space_between_connections: 0.5cm
