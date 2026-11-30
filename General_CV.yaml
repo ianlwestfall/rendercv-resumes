@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Ian Westfall
-  headline: Operations & Customer Service Professional | Team Leadership
+  headline: Customer Service | Operations | Administrative Support
   location: Algonquin, IL
   email: ianlwestfall@gmail.com
   photo:
@@ -13,9 +13,8 @@ cv:
   custom_connections:
   sections:
     Summary:
-      - bullet: Operations and customer service professional with experience supervising teams and coordinating workflows
-      - bullet: Skilled in customer communication, issue resolution, documentation, prioritization, and process improvement
-      - bullet: Recognized for high productivity, dependable service, clear communication, and strong organizational skills
+      - bullet: Experience in customer service, daily operations, team supervision, and support across multiple locations
+      - bullet: Skilled in workload coordination, issue resolution, accurate recordkeeping, and process improvement
     experience:
       - company: Career Break
         position: Family Caregiving
@@ -42,12 +41,10 @@ cv:
         location: Hampshire, IL
         summary:
         highlights:
-          - Ranked first in resolved incidents, 19% ahead of second place and 55% above team average
+          - Ranked 1st among Technology Coordinators in resolved incidents, 19% ahead of No. 2 and 55% above team average
           - Supported staff and students across 7+ schools through in-person, remote, and phone assistance
-          - Independently prioritized requests, documented resolutions, and minimized disruption to school operations
-          - Praised by district leaders for clearly explaining IT issues while making teachers and staff feel respected
-          - Imaged and prepared staff laptops for a district-wide summer deployment involving thousands of devices
-          - Took on Chromebook repairs and warranty claims during busy periods to support another district team
+          - Independently managed schedules, prioritized service requests, and documented resolutions
+          - Assisted another support team with equipment repairs and warranty claims during periods of high demand
       - company: State Farm
         position: Infrastructure Analyst Intern
         date:
@@ -56,8 +53,17 @@ cv:
         location: Remote
         summary:
         highlights:
-          - Supported enterprise virtual machines, documented server configurations and access controls for a remote team
-          - Clarified access requirements and updated team documentation to guide future virtual machine requests
+          - Collaborated with a remote team, reviewed access requirements, and updated internal documentation
+      - company: Crown Community Development
+        position: Landscape Crew (Seasonal)
+        date:
+        start_date: 2018-03
+        end_date: 2018-08
+        location:
+        summary:
+        highlights:
+          - Performed landscaping, property maintenance, equipment operation, and construction site cleanup
+          - Worked with crew members to complete scheduled tasks and maintain safe, orderly work areas
       - company: Elgin Community College
         position: Computer Lab Assistant
         date:
@@ -66,7 +72,7 @@ cv:
         location: Elgin, IL
         summary:
         highlights:
-          - Assisted students with technical issues and helped IT staff set up, image, and deploy workstations
+          - Assisted students, maintained computer labs, and helped prepare and deploy equipment for classrooms
       - company: Pauly Toyota
         position: Assistant Service Manager
         date:
@@ -75,20 +81,21 @@ cv:
         location: Crystal Lake, IL
         summary:
         highlights:
-          - Supervised five technicians, coordinating repairs to meet deadlines, maintain productivity, and control costs
-          - Tracked repair orders, billing, and warranty claims; communicated recommendations and timelines to customers
-          - Created a quick-reference guide adopted by all service writers, simplifying access to contacts and procedures
+          - Supervised five technicians, assigned work, and adjusted workloads to meet deadlines and control costs
+          - Explained service recommendations, costs, and completion timelines to customers
+          - Maintained repair orders and billing records; processed manufacturer, extended warranty, and insurance claims
+          - Created a two-page reference guide adopted by all service writers, simplifying daily workflows
     skills:
       - label: Operations & Administration
-        details: Work order processing, recordkeeping, scheduling, warranty claims
+        details: Scheduling, work orders, billing records, warranty claims
       - label: Customer Service
-        details: Customer communication, issue resolution, phone support, explaining technical information
-      - label: Organization & Leadership
-        details: Team supervision, prioritization, documentation, process improvement
+        details: Customer communication, issue resolution, telephone support, sales
+      - label: Team Leadership
+        details: Staff supervision, workload coordination, prioritization, process improvement
+      - label: Retail & Inventory
+        details: Stock organization, inventory management, receiving deliveries, pricing
       - label: Computer & Office Skills
-        details: Microsoft Word, Excel, PowerPoint, Windows, technical troubleshooting
-      - label: Sales & Retail Operations
-        details: Sales, inventory management, pricing, stock organization, store operations
+        details: Microsoft Office (Word, Excel, PowerPoint), Google Workspace, Windows
     education:
       - institution: Boston University
         area: Software Development

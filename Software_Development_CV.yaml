@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://raw.githubusercontent.com/rendercv/rendercv/refs/tags/v2.8/schema.json
 cv:
   name: Ian Westfall
-  headline: Software Developer | Java • JavaScript • SQL • REST APIs • Docker
+  headline: Software Developer | Java • JavaScript • TypeScript • SQL • REST APIs
   location: Algonquin, IL
   email: ianlwestfall@gmail.com
   photo:
@@ -15,21 +15,29 @@ cv:
   custom_connections:
   sections:
     Summary:
-      - bullet: M.S. in Software Development; built Java applications, REST APIs, and database-backed web apps
-      - bullet: 3 years of IT experience in troubleshooting, documentation, and enterprise systems support
+      - bullet: M.S. in Software Development with graduate training in Java, full-stack web development, and software design
+      - bullet: 3 years of IT experience in troubleshooting, technical documentation, and enterprise infrastructure support
     skills:
-      - label: Code
-        details: Java, JavaScript, TypeScript, SQL, PHP, HTML, CSS | **Web:** Node.js, Express.js, React, Angular, REST APIs, JDBC
-      - label: Tools
-        details: Git, GitHub, Docker, UML, OOP, design patterns, unit testing, JUnit | **Databases:** MySQL, MongoDB, MariaDB
+      - label: Languages
+        details: Java, JavaScript, TypeScript, SQL, PHP, HTML, CSS, C++
+      - label: Web Development
+        details: React, Node.js, Express.js, Angular, REST APIs, JSON, responsive design
+      - label: Databases
+        details: MySQL, MongoDB, MariaDB, SQLite, relational databases, NoSQL
+      - label: Software Engineering
+        details: OOP, data structures, algorithms, design patterns, UML, Agile, SDLC
+      - label: Development Tools & Testing
+        details: Git, GitHub, Docker, Docker Compose, JUnit, IntelliJ IDEA, VS Code
     Graduate Coursework Highlights:
-      - bullet: Built REST APIs with Node.js, Express, and MongoDB for employee CRUD operations (Server-Side Web Dev)
-      - bullet: Developed a PHP/MySQL shopping cart with stock checks and administrative CRUD features (Server-Side Web Dev)
-      - bullet: Implemented Java OOP with interfaces, exceptions, and JDBC database connectivity (Info Structures with Java)
-      - bullet: Solved data structures and algorithms problems in Java; analyzed time complexity (DSA)
-      - bullet: Applied design patterns and refactoring; created UML class, state, and activity diagrams (Software Design)
-      - bullet: Built UIs with React, TypeScript, Angular, and Ionic; created an Android build with Capacitor (Web App Dev)
-      - bullet: Practiced Java generics, lambdas, streams, concurrency, and JUnit testing (Advanced Programming Techniques)
+      - bullet: Applied object-oriented programming in Java, including generics, streams, and database connectivity
+      - bullet: Studied REST API development with Node.js, Express.js, and MongoDB, plus PHP/MySQL web applications
+      - bullet: Studied React components, hooks, routing, TypeScript, responsive design, and asynchronous HTTP requests
+      - bullet: Applied design patterns and refactoring; developed requirements, use cases, and UML diagrams
+      - bullet: Analyzed data structures, algorithms, and time complexity; used JUnit for Java unit testing
+      - bullet: Studied web application security, including SQL injection, cross-site scripting, and secure input handling
+    Projects:
+      - bullet: Built and maintain a Linux home server hosting 24 Docker containers, MariaDB, and Windows Server VMs
+      - bullet: Deploy applications using Docker Compose and configure container networking, automated backups, and updates
     experience:
       - company: Career Break
         position: Family Caregiving
@@ -49,14 +57,15 @@ cv:
         location: Hampshire, IL
         highlights:
           - "Ranked #1 in resolved incidents: 19% ahead of the next coordinator and 55% above team average"
-          - Diagnosed and documented software, hardware, and network issues across 7+ schools
+          - Diagnosed software, hardware, and network issues across 7+ schools; documented resolutions in Ivanti
       - company: State Farm
         position: Infrastructure Analyst Intern
         start_date: 2020-05
         end_date: 2020-07
         location: Remote
         highlights:
-          - Provisioned VMware VMs for development teams; documented access controls and provisioning requirements
+          - Provisioned VMware VMs for development teams; reviewed access permissions and documented standards
+          - Collaborated with a distributed infrastructure team and participated in daily standups
       - company: Elgin Community College
         position: Computer Lab Assistant
         start_date: 2017-02
@@ -64,16 +73,6 @@ cv:
         location: Elgin, IL
         highlights:
           - Supported students and helped IT staff troubleshoot, configure, image, and deploy workstations
-      - company: Pauly Toyota
-        position: Assistant Service Manager
-        start_date: 2014-08
-        end_date: 2017-02
-        location: Crystal Lake, IL
-        highlights:
-          - Supervised five technicians, prioritized repairs, and explained technical issues to customers
-    Projects:
-      - bullet: Built and maintain a home lab server hosting 24 Docker containers, MariaDB, and Windows Server VMs
-      - bullet: Deploy applications using Docker Compose; troubleshoot startup failures through logs and configuration changes
     education:
       - institution: Boston University
         area: Software Development

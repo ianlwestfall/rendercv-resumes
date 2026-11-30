@@ -9,37 +9,54 @@ cv:
       username: ianlwestfall
 
   sections:
+    # Replace all placeholders with verified information before submitting.
     "Application for JOB_TITLE":
       - APPLICATION_DATE
+      # Omit unknown recipient details and remove their associated #linebreak() markers.
       - >-
         HIRING_MANAGER_NAME#linebreak()
         HIRING_MANAGER_TITLE#linebreak()
         COMPANY_NAME#linebreak()
         COMPANY_LOCATION
+      # Use the recipient's name if known; otherwise, use Hiring Team or Hiring Committee.
       - Dear HIRING_MANAGER_OR_TEAM,
+      # Introduction: State the position, relevant background, and a specific reason for applying.
       - >-
-        I am writing to apply for the JOB_TITLE position at COMPANY_NAME.
-        My background includes approximately three years of IT experience
-        across educational and enterprise environments, as well as an M.S.
-        in Software Development. I am particularly interested in this
-        opportunity because COMPANY_OR_ROLE_SPECIFIC_REASON.
+        I am applying for the JOB_TITLE position at COMPANY_NAME.
+        My background combines three years of IT experience across educational and
+        enterprise environments with graduate training in software development.
+        I am particularly interested in this opportunity because
+        COMPANY_OR_ROLE_SPECIFIC_REASON.
+      # Professional experience: Retain, shorten, or replace this example based on the position.
       - >-
         As a Technology Coordinator at Community Unit School District 300,
         I supported staff and students across more than seven schools,
-        troubleshooting Windows computers, classroom equipment, software,
-        and network connectivity. I ranked first among Technology
-        Coordinators in resolved incidents, completing 19% more than the
-        next coordinator and 55% more than the team average.
+        troubleshooting hardware, software, classroom technology, and network
+        connectivity issues. I ranked first among Technology Coordinators in
+        resolved incidents, resolving 19% more than the second-ranked coordinator
+        and 55% more than the team average.
+      # Additional qualifications: Prioritize education, professional experience, or projects
+      # according to the role. For software development roles, consider moving this paragraph
+      # ahead of the IT support example and expanding on relevant academic programming work.
       - >-
-        I also supported virtual machines and server infrastructure during
-        an internship at State Farm and have continued building my technical
-        skills through personal projects. I hold an M.S. in Software
-        Development from Boston University and a B.S. in Computer and
+        During my infrastructure internship at State Farm, I provisioned virtual
+        machines and supported enterprise server infrastructure. I earned an M.S.
+        in Software Development and a Graduate Certificate in Web Application
+        Development from Boston University, as well as a B.S. in Computer and
         Information Technology from Eastern Illinois University.
         ROLE_SPECIFIC_SKILLS_OR_PROJECT_EXAMPLE.
+      # Replace the example placeholder with one or two sentences connecting documented
+      # skills, accomplishments, or projects to the position. Distinguish professional,
+      # academic, and personal experience where needed. Remove if redundant.
+      # Optional career break paragraph: Uncomment or adapt only when relevant.
+      # - >-
+      #   Following graduate school, I took a career break for family caregiving.
+      #   During that time, I continued developing my technical skills through personal
+      #   server and network administration. My caregiving responsibilities have concluded,
+      #   and I am available for full-time employment.
       - >-
-        I would welcome the opportunity to discuss how I could contribute
-        to COMPANY_NAME. Thank you for your time and consideration.
+        I would welcome the opportunity to discuss how my experience and skills could
+        contribute to COMPANY_NAME. Thank you for your time and consideration.
       - Sincerely,
       - Ian Westfall
 
